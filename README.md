@@ -55,6 +55,7 @@ The available dataset contains the following columns:
 
 ## Screenshot / Demo
 - Show what the dash board looks like
+- ![Omato Dashboard](Snapshot%20of%20the%20Dashboard.png)
 - Example : https://github.com/abhishek-awasthi23/Omato-Sales-Analysis/blob/main/Snapshot%20of%20the%20Dashboard.png
 
 ##  Author
