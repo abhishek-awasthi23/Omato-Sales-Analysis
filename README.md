@@ -53,6 +53,10 @@ The available dataset contains the following columns:
 - Business-oriented insights
 - Git and GitHub project management
 
+## Screenshot / Demo
+- Show what the dash board looks like
+- Example : https://github.com/abhishek-awasthi23/Omato-Sales-Analysis/blob/main/Snapshot%20of%20the%20Dashboard.png
+
 ##  Author
 M.Sc. Statistics Student | Aspiring Data Analyst
 
